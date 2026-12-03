@@ -1,0 +1,55 @@
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE and editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# Generated pipeline outputs
+outputs/
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Local executables and downloaded tools
+ffmpeg/
+mediamtx/
+
+
+# YOLO model weights
+*.pt
